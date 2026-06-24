@@ -1,0 +1,70 @@
+{
+  "profil": {
+    "nama": "Marsel Pramono",
+    "tagline": "Electronics Engineering Student & Embedded Systems Developer",
+    "lokasi": "Blora, Jawa Tengah",
+    "email": "marcelpramono2@gmail.com",
+    "telepon": "081229330822",
+    "bio": "Mahasiswa Teknik Elektronika Politeknik Negeri Semarang dengan kemampuan kuat dalam berbagai perangkat lunak teknis. Berpengalaman dalam pengembangan proyek berbasis sensor dan mikrokontroler, serta memiliki kemampuan komunikasi yang baik dalam bekerja secara mandiri maupun tim.",
+    "keahlian": ["CV AVR", "Arduino IDE", "CX Programmer", "AVR Studio", "Microsoft Office", "Sensor & Mikrokontroler", "IoT Development", "Embedded Systems"]
+  },
+  "proyek": [
+    {
+      "id": 1,
+      "judul": "Car Braking Control System",
+      "kategori": "Arduino",
+      "tahun": "2024",
+      "deskripsi": "Sistem kontrol pengereman otomatis pada kendaraan menggunakan sensor ultrasonik HC-SR04 dan Arduino. Sistem mendeteksi jarak aman dan mengaktifkan rem secara otomatis untuk mencegah tabrakan.",
+      "gambar": "assets/images/project-1.jpg",
+      "tags": ["HC-SR04", "Arduino", "Sensor"]
+    },
+    {
+      "id": 2,
+      "judul": "IoT Smart Fan",
+      "kategori": "IoT",
+      "tahun": "2024",
+      "deskripsi": "Kipas pintar berbasis IoT yang dikontrol otomatis menggunakan sensor IR dan sensor suhu. Kipas menyesuaikan kecepatan berdasarkan suhu ruangan dan kehadiran orang secara real-time.",
+      "gambar": "assets/images/project-2.jpg",
+      "tags": ["IoT", "IR Sensor", "Temperature Sensor"]
+    },
+    {
+      "id": 3,
+      "judul": "Water Leveling System",
+      "kategori": "Embedded",
+      "tahun": "2023",
+      "deskripsi": "Sistem monitoring dan kontrol ketinggian air otomatis. Menggunakan sensor level air untuk mengontrol pompa secara otomatis agar volume air tetap pada level yang ditentukan.",
+      "gambar": "assets/images/project-3.jpg",
+      "tags": ["Sensor", "Embedded", "Otomasi"]
+    },
+    {
+      "id": 4,
+      "judul": "Earthquake Detection System",
+      "kategori": "AVR",
+      "tahun": "2023",
+      "deskripsi": "Sistem deteksi gempa bumi menggunakan sensor getar SW-420 dengan mikrokontroler ATmega8535 yang diprogram menggunakan AVR Studio. Menampilkan alert dan data getaran secara real-time.",
+      "gambar": "assets/images/project-4.jpg",
+      "tags": ["SW-420", "ATmega8535", "AVR Studio"]
+    }
+  ],
+  "pengalaman": [
+    {
+      "posisi": "Mahasiswa Aktif — Teknik Elektronika",
+      "tempat": "Politeknik Negeri Semarang",
+      "periode": "2023 — Sekarang",
+      "deskripsi": "Program D3 Teknik Elektronika. Fokus pada pengembangan sistem embedded, pemrograman mikrokontroler, dan proyek IoT berbasis sensor."
+    },
+    {
+      "posisi": "Siswa — SMA N 1 Ngawen",
+      "tempat": "Blora, Jawa Tengah",
+      "periode": "2020 — 2023",
+      "deskripsi": "Menyelesaikan pendidikan SMA dengan minat kuat di bidang sains dan teknologi, menjadi landasan studi teknik elektronika."
+    }
+  ],
+  "pendidikan": [
+    {
+      "gelar": "D3 Teknik Elektronika",
+      "institusi": "Politeknik Negeri Semarang",
+      "tahun": "2023 — Sekarang"
+    }
+  ]
+}

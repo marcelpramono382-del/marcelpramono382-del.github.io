@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio Marsel Pramono — Electronics Engineering Student, Politeknik Negeri Semarang" />
+  <meta name="author" content="Marsel Pramono" />
+  <meta property="og:title" content="Marsel Pramono — Electronics Engineering" />
+  <meta property="og:description" content="Embedded systems, mikrokontroler, dan IoT development." />
+  <meta property="og:type" content="website" />
+  <title>Marsel Pramono — Electronics Engineering</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<div class="cursor" aria-hidden="true"></div>
+
+<div id="loader" role="status" aria-label="Memuat halaman">
+  <div>
+    <p class="loader-text">Memuat portofolio</p>
+    <div class="loader-bar"></div>
+  </div>
+</div>
+
+<nav aria-label="Navigasi utama">
+  <a href="#hero" class="nav-logo">MP</a>
+  <ul class="nav-links">
+    <li><a href="#karya">Proyek</a></li>
+    <li><a href="#tentang">Tentang</a></li>
+    <li><a href="#pengalaman">Pendidikan</a></li>
+    <li><a href="#kontak">Kontak</a></li>
+  </ul>
+  <a href="docs/cv-original.pdf" class="nav-cta" target="_blank" rel="noopener" download="CV_Marsel_Pramono.pdf">
+    Unduh CV
+  </a>
+  <button class="hamburger" aria-label="Buka menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero" aria-label="Perkenalan">
+  <div class="hero-number" aria-hidden="true">EE</div>
+  <p class="hero-eyebrow">Electronics Engineering Student</p>
+  <h1 class="hero-name">
+    <span class="hero-name-text">Marsel Pramono</span><span>.</span>
+  </h1>
+  <p class="hero-desc">
+    <span class="hero-desc-text">
+      Mahasiswa Teknik Elektronika Politeknik Negeri Semarang.
+      Berpengalaman dalam sensor, mikrokontroler, dan pengembangan sistem IoT.
+    </span>
+  </p>
+  <div class="hero-actions">
+    <a href="#karya" class="btn-primary">Lihat Proyek →</a>
+    <a href="#kontak" class="btn-ghost">Hubungi Aku</a>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">Scroll</div>
+</section>
+
+<!-- KARYA / PROYEK -->
+<section id="karya" aria-label="Proyek">
+  <div class="section-header">
+    <p class="section-label reveal">Portofolio</p>
+    <h2 class="section-title reveal">Proyek Unggulan</h2>
+    <div class="filter-bar reveal" role="group" aria-label="Filter kategori"></div>
+  </div>
+  <div class="project-grid" role="list"></div>
+</section>
+
+<!-- TENTANG -->
+<section id="tentang" aria-label="Tentang saya">
+  <div class="about-image-wrap reveal">
+    <img
+      class="about-img"
+      src="assets/images/foto-profil.png"
+      alt="Foto profil Marsel Pramono"
+      onerror="this.style.display='none'; document.querySelector('.about-img-placeholder').style.display='flex';"
+    />
+    <div class="about-img-placeholder" style="display:none;" aria-hidden="true">
+      <span>📷</span><span>foto-profil.png</span>
+    </div>
+  </div>
+
+  <div class="about-text">
+    <p class="section-label reveal">Tentang</p>
+    <h2 class="section-title reveal">Engineer dengan<br /><span style="color: var(--accent)">passion.</span></h2>
+    <p class="about-bio reveal">
+      <span class="about-bio-text">
+        Mahasiswa Teknik Elektronika Politeknik Negeri Semarang dengan kemampuan kuat
+        dalam berbagai perangkat lunak teknis. Berpengalaman dalam pengembangan proyek
+        berbasis sensor dan mikrokontroler, serta memiliki kemampuan komunikasi yang baik
+        dalam bekerja secara mandiri maupun tim.
+      </span>
+    </p>
+    <div class="skills-grid reveal"></div>
+    <div class="stats-row reveal">
+      <div class="stat">
+        <p class="stat-number" data-count="4" data-suffix="+">4+</p>
+        <p class="stat-label">Proyek selesai</p>
+      </div>
+      <div class="stat">
+        <p class="stat-number" data-count="5" data-suffix="">5</p>
+        <p class="stat-label">Tools dikuasai</p>
+      </div>
+      <div class="stat">
+        <p class="stat-number" data-count="2" data-suffix="">2</p>
+        <p class="stat-label">Tahun belajar</p>
+      </div>
+    </div>
+    <div style="margin-top: 2rem;">
+      <a href="docs/cv-original.pdf" class="btn-primary" download="CV_Marsel_Pramono.pdf">Unduh CV lengkap →</a>
+    </div>
+  </div>
+</section>
+
+<!-- PENDIDIKAN & PENGALAMAN -->
+<section id="pengalaman" aria-label="Pendidikan dan pengalaman">
+  <div class="exp-layout">
+    <div class="exp-left">
+      <p class="section-label reveal">Perjalanan</p>
+      <h2 class="section-title reveal">Pendidikan<br />&amp; pengalaman.</h2>
+    </div>
+    <div class="exp-right">
+      <div class="exp-list"></div>
+      <div class="edu-block reveal"></div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" aria-label="Kontak">
+  <p class="section-label reveal">Kontak</p>
+  <h2 class="kontak-huge reveal">Ayo<br /><span>berkolaborasi</span><br />bersama.</h2>
+  <p class="kontak-sub reveal">
+    Tertarik bekerja sama atau ada pertanyaan tentang proyek?
+    Jangan ragu untuk menghubungi aku!
+  </p>
+  <div class="kontak-links reveal">
+    <a href="mailto:marcelpramono2@gmail.com" class="kontak-link link-email">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      <span class="link-email-text">marcelpramono2@gmail.com</span>
+    </a>
+    <a href="tel:081229330822" class="kontak-link">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      081229330822
+    </a>
+    <a href="https://maps.google.com/?q=Blora,+Jawa+Tengah" class="kontak-link" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Blora, Jawa Tengah
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span>© 2024 Marsel Pramono. Mahasiswa Teknik Elektronika — Politeknik Negeri Semarang.</span>
+  <span>Blora, Jawa Tengah</span>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" role="dialog" aria-modal="true" aria-label="Detail proyek">
+  <div class="modal">
+    <button class="modal-close" aria-label="Tutup">✕</button>
+    <img class="modal-img" src="" alt="" />
+    <div class="modal-img-placeholder" style="display:none;"></div>
+    <div class="modal-body"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
